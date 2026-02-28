@@ -41,7 +41,7 @@ Your contributions are welcomed. Add links to "Links Sent by Readers" [by yourse
 
 ### Articles and Working Papers
 
-* [IDEAS RePEc](https://ideas.repec.org/) - The largest database of economics publications (2,000,000 items). Searching through papers is easier with Google: ``site:ideas.repec.org <search term>``. Index sources mentioned below.
+* [IDEAS RePEc](https://ideas.repec.org/) - The largest database of economics publications (2,000,000 items). Searching through papers is easier with Google: `site:ideas.repec.org <search term>`. Index sources mentioned below.
 * [NBER](http://nber.org/papers.html) - Working papers by major researchers. Many of these papers get published in peer-reviewed journal.
 * [SSRN Economics](http://ssrn.com/en/index.cfm/ern/) - Working papers, no journal publications.
 * [Google Scholar](http://scholar.google.com/) - Searching academic literature in general. Features author pages and citation counters. If you look for economic writings only, IDEAS would be more powerful.
@@ -50,6 +50,7 @@ Your contributions are welcomed. Add links to "Links Sent by Readers" [by yourse
 
 Datasets
 
+* [AI Displacement Tracker](https://github.com/noahaust2/ai-displacement-tracker) - Structured dataset tracking 86 AI-attributed workforce reduction events (445,000+ workers) across 12 countries and 11 sectors with 3-tier attribution methodology.
 * [FRED2](https://research.stlouisfed.org/fred2/) - 380,000 (macro) time series from 80 sources. Supports plugins for importing data into Excel, Stata, R, and others. Has a mobile app.
 * [World Bank Data](http://data.worldbank.org/) - International macro time series. Has data import plugins.
 * [IMF Data](http://www.imf.org/en/Data) - The standard reference for macro data.
@@ -153,7 +154,7 @@ _Sorted alphabetically_
 
 ### Economists
 
-* [davidrpugh](https://github.com/davidrpugh) - Institute for New Economic Thinking, Oxford Martin School; Oxford Mathematical Institute, Oxford, UK. 
+* [davidrpugh](https://github.com/davidrpugh) - Institute for New Economic Thinking, Oxford Martin School; Oxford Mathematical Institute, Oxford, UK.
 * [gboehl](https://github.com/gboehl) - Universität Bonn, Bonn, Germany.
 * [hmgaudecker](https://github.com/hmgaudecker) - Universität Bonn, Bonn, Germany.
 * [jesusfv](https://github.com/jesusfv)
