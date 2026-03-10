@@ -57,6 +57,7 @@ Datasets
 * [MEDevEcon](https://sites.google.com/site/medevecon/devecondata) - Data related to development economics.
 * [Monetary Economics: Data Sources](https://sites.google.com/site/davesmant/various/data-sets-sources) - Overview of macro data sources.
 * [OFFSTATS](http://www.offstats.auckland.ac.nz/) - Links to official data sources by country and subject.
+* [AI Job Displacement Tracker](https://github.com/noahaust2/ai-displacement-tracker) - Structured dataset tracking 108 AI-attributed workforce displacement events across 15 countries and 13 sectors. Source-verified with three-tier attribution. JSON, CSV, and summary formats. CC-BY-4.0.
 
 Search
 
