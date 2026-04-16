@@ -53,6 +53,7 @@ Datasets
 * [FRED2](https://research.stlouisfed.org/fred2/) - 380,000 (macro) time series from 80 sources. Supports plugins for importing data into Excel, Stata, R, and others. Has a mobile app.
 * [World Bank Data](http://data.worldbank.org/) - International macro time series. Has data import plugins.
 * [IMF Data](http://www.imf.org/en/Data) - The standard reference for macro data.
+* [FXMacroData](https://fxmacrodata.com/) - API for macroeconomic and central bank data across 18 currencies, including policy rates, inflation, employment, GDP, and release calendars.
 * [Quandl](https://www.quandl.com/) - Aggregate financial and economic data from multiple sources. Some data vendors sell their data via this service. Good integration with statistical software.
 * [MEDevEcon](https://sites.google.com/site/medevecon/devecondata) - Data related to development economics.
 * [Monetary Economics: Data Sources](https://sites.google.com/site/davesmant/various/data-sets-sources) - Overview of macro data sources.
